@@ -1,0 +1,16 @@
+# LaTeX build artefacts (Overleaf compiles its own)
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.xdv
+resume.pdf
+
+# macOS
+.DS_Store
